@@ -1,0 +1,1 @@
+See the sidebar for navigation. Most paths are prefixed with http://www.dominos.jp/json/W003/, and those which are not will have their full URLs included.
