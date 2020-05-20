@@ -1,4 +1,4 @@
-GET request
+GET request  
 Uses HTTP Basic Auth with username `domino2010` and password `iPhone`
 ```{"limited_start_date": "yyyy-MM-dd HH:mm:ss", // Asia/Tokyo time
  "limited_end_date": "yyyy-MM-dd HH:mm:ss",
