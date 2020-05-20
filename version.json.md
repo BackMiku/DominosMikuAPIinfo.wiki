@@ -17,11 +17,9 @@ GET https://www.dominos.jp/json/W003/version.json
 ```jsonc
 {
     "statusC": 0, // integer
-    /* if 1, checks [DPDominosAPIVersion delegate respondsToSelector:versionIsInvalid], and if false, returns
-    (in human terms, checks if we can raise an error if the version is invalid) */
+    /* set to 1 if you want to force the update message, otherwise it uses the check below and update is optional */
     "limitVersion": 0.0 // float
     /* should always be set to current version (1.15)
-    if greater than current version tells you to update
-    if lesser than current version tells you to update and says it's invalid*/
+    if greater than current version tells you to update */
 }
 ```
