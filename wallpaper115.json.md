@@ -1,6 +1,6 @@
 GET request  
 Uses HTTP Basic Auth with username `domino2010` and password `iPhone`
-
+Full path: `https://www.dominos.jp/json/W003/wallpaper/wallpaper115.json`
 ```js
 {
     "limited_start_date": "yyyy-MM-dd HH:mm:ss", // Asia/Tokyo time
