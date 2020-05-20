@@ -1,6 +1,20 @@
-GET request  
-Uses HTTP Basic Auth with username `domino2010` and password `iPhone`
-Full path: `https://www.dominos.jp/json/W003/wallpaper/wallpaper115.json`
+### Client-side request info
+
+```
+GET https://www.dominos.jp/json/W003/wallpaper/wallpaper115.json
+    Host: www.dominos.jp
+    Authorization: Basic ZG9taW5vMjAxMDppUGhvbmU= // domino2010:iPhone
+    Accept-Encoding: gzip, deflate
+    Content-Type: application/json
+    Accept-Language: en-us
+    Accept: application/json
+    Connection: keep-alive
+    Proxy-Connection: keep-alive
+    User-Agent: domino/1.15 CFNetwork/758.5.3 Darwin/15.6.0
+```
+
+### Analysis of expected response based on reverse-engineering the app
+
 ```js
 {
     "limited_start_date": "yyyy-MM-dd HH:mm:ss", // Asia/Tokyo time
