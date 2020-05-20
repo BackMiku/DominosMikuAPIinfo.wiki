@@ -15,7 +15,7 @@ GET https://www.dominos.jp/json/W003/wallpaper/wallpaper115.json
 
 ### Analysis of expected response based on reverse-engineering the app
 
-```js
+```jsonc
 {
     "limited_start_date": "yyyy-MM-dd HH:mm:ss", // Asia/Tokyo time
     "limited_end_date": "yyyy-MM-dd HH:mm:ss",
