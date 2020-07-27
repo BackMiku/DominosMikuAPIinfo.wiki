@@ -1,3 +1,5 @@
+Used to check for and optionally force updates.
+
 ### Client-side request info
 
 ```
